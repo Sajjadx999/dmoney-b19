@@ -40,3 +40,9 @@ Reports/report.html
 - Collection/dmoney-b19.json - Postman collection used for API testing
 - report.js - Newman script that runs the collection and exports the report
 - Reports/ - Output folder for generated HTML reports
+
+## Reports
+<img width="560" height="595" alt="test8" src="https://github.com/user-attachments/assets/fa20e667-abd9-4815-8087-66a1c8a090fe" />
+
+## Documentation
+https://documenter.getpostman.com/view/38014443/2sBY4TpxgC
